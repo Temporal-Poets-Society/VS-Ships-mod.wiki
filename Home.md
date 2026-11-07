@@ -17,6 +17,9 @@
 
 ## How a ship moves
 
+![The caravel in a force 12 storm with rain, heeled and pitching](images/caravel-storm-beam.jpg)
+
+
 Ships has its own ship physics (`ShipMotion`). Each wave train is integrated over the hull's waterplane, with the encounter frequency, separate heave, pitch and roll periods and damping, sail steadying, heel in the wind and yaw from the waves. Near a beach the ship also follows the drawn surf: a plane is fitted to the drawn surface under her hull. On the server she drifts with Sea's longshore and rip currents, except at anchor or aground.
 
 License: GPL-3.0.
